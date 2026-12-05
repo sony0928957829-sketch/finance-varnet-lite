@@ -7,20 +7,20 @@
 ## 0. 今日自動摘要
 
 - **市場狀態：** 轉弱
-- **平均風險：** 53.83
-- **異常標的：** ^VIX、AMD、TX
-- **相對強勢：** TSLA、DX-Y.NYB、TWD=X
+- **平均風險：** 54.12
+- **異常標的：** BTC-USD、AMD、^VIX
+- **相對強勢：** TSLA、DX-Y.NYB、^VIX
 - **相對弱勢：** BTC-USD、NVDA、2382.TW
 - **資料品質：** 警告（2 項）
 - **觀察重點：**
-  - 優先追蹤 ^VIX 的波動與異常風險是否持續升高。
+  - 優先追蹤 BTC-USD 的波動與異常風險是否持續升高。
   - 觀察 BTC-USD 能否停止轉弱，並修復短中期動能。
-  - US_VOLATILITY 與 US 單日表現差距約 21.09%，留意跨市場背離。
+  - US_VOLATILITY 與 CRYPTO 單日表現差距約 31.31%，留意跨市場背離。
   - 資料健康檢查有警告，解讀訊號時需保留不確定性。
 
 ## 1. 市場總覽
 
-- 平均風險分數：53.83
+- 平均風險分數：54.12
 - 主要目的：找出相對強弱、波動擴大與異常訊號。
 
 ## 2. 標的分數表
@@ -30,34 +30,34 @@
 | 2317.TW | 223.00 | -2.19% | -0.67% | 0.00 | 47.69 | 30.77 | 54.16 | 偏弱/中 |
 | 2330.TW | 2,260.00 | -2.38% | 5.85% | 40.00 | 59.86 | 63.38 | 50.34 | 中性/中 |
 | 2382.TW | 270.00 | -2.88% | -7.06% | 0.00 | 29.16 | 0.00 | 61.71 | 偏弱/高 |
-| AMD | 446.83 | -8.89% | 10.49% | 15.00 | 59.58 | — | 65.09 | 轉弱/高 |
-| BTC-USD | 51,287.57 | -2.79% | -20.02% | 0.00 | 0.00 | — | 63.32 | 偏弱/高 |
-| DX-Y.NYB | 104.81 | -0.22% | 2.52% | 100.00 | 54.33 | — | 23.78 | 偏多/低 |
-| NVDA | 137.95 | -8.38% | -23.92% | 0.00 | 0.00 | — | 62.38 | 偏弱/高 |
+| AMD | 451.14 | -8.01% | 11.56% | 15.00 | 63.97 | — | 65.12 | 轉弱/高 |
+| BTC-USD | 45,417.23 | -13.92% | -29.18% | 0.00 | 0.00 | — | 66.73 | 偏弱/高 |
+| DX-Y.NYB | 104.94 | -0.09% | 2.66% | 100.00 | 54.99 | — | 23.75 | 偏多/低 |
+| NVDA | 138.81 | -7.81% | -23.44% | 0.00 | 0.00 | — | 62.69 | 偏弱/高 |
 | TAIEX | 40,963.46 | -2.57% | 3.18% | 40.00 | 56.55 | — | 63.14 | 轉弱/高 |
-| TSLA | 412.31 | -2.93% | 19.97% | 100.00 | 78.49 | — | 63.08 | 偏多/高 |
-| TWD=X | 33.02 | 0.18% | -0.27% | 85.00 | 50.43 | — | 26.55 | 中性/低 |
-| TX | 40,690.00 | -3.12% | 2.27% | 40.00 | 52.91 | 45.47 | 63.62 | 轉弱/高 |
-| ^TNX | 5.00 | -1.54% | 3.33% | 55.00 | 53.90 | — | 37.51 | 中性/中 |
-| ^VIX | 21.11 | 14.36% | -17.67% | 60.00 | 43.66 | — | 65.10 | 中性/高 |
+| TSLA | 410.65 | -3.32% | 19.48% | 100.00 | 76.54 | — | 63.38 | 偏多/高 |
+| TWD=X | 32.92 | -0.14% | -0.58% | 60.00 | 48.86 | — | 26.68 | 中性/低 |
+| TX | 40,690.00 | -3.12% | 2.27% | 40.00 | 52.91 | 45.47 | 63.84 | 轉弱/高 |
+| ^TNX | 5.02 | -1.06% | 3.82% | 55.00 | 56.26 | — | 36.98 | 中性/中 |
+| ^VIX | 21.67 | 17.39% | -15.48% | 60.00 | 58.83 | — | 64.99 | 中性/高 |
 
 ## 3. 今日異常訊號
 
-- **^VIX**：風險分數 65.10，波動風險 100.00，小波異常 23.31，量比 —。
-- **AMD**：風險分數 65.09，波動風險 100.00，小波異常 19.25，量比 0.31。
-- **TX**：風險分數 63.62，波動風險 100.00，小波異常 7.82，量比 0.81。
+- **BTC-USD**：風險分數 66.73，波動風險 100.00，小波異常 36.54，量比 2.57。
+- **AMD**：風險分數 65.12，波動風險 100.00，小波異常 17.51，量比 0.80。
+- **^VIX**：風險分數 64.99，波動風險 100.00，小波異常 20.16，量比 —。
 
 ## 4. 相對強弱排序
 
-**相對強勢：** TSLA、DX-Y.NYB、TWD=X
+**相對強勢：** TSLA、DX-Y.NYB、^VIX
 
 **相對弱勢：** BTC-USD、NVDA、2382.TW
 
 ## 5. 隔日觀察重點
 
-- 優先追蹤 ^VIX 的波動與異常風險是否持續升高。
+- 優先追蹤 BTC-USD 的波動與異常風險是否持續升高。
 - 觀察 BTC-USD 能否停止轉弱，並修復短中期動能。
-- US_VOLATILITY 與 US 單日表現差距約 21.09%，留意跨市場背離。
+- US_VOLATILITY 與 CRYPTO 單日表現差距約 31.31%，留意跨市場背離。
 - 資料健康檢查有警告，解讀訊號時需保留不確定性。
 
 ## 6. 未來高低區間模型
@@ -89,7 +89,7 @@
 - **derivatives.taiwan_futures_open_interest**：ok，6059 筆，來源 finmind（備援）
 - **derivatives.taiwan_options**：ok，374324 筆，來源 finmind
 - **news.market_events**：ok，99 筆，來源 yahoo_finance_news
-  - 新聞觀察：Trump Administration ‘Could Not Clear a Path’ for SK Hynix’s $45 Billion New York Chip Plant, Says NY Governor’s Office. The Stock Is Tumbling 8% Now
-  - 新聞觀察：‘There Isn’t a Credible Threat,’ Michael Saylor Says of the Quantum Scare. Strategy Still Is Still Down 6% as Bitcoin Stocks Stay Under Pressure
-  - 新聞觀察：‘There Isn’t a Credible Threat,’ Michael Saylor Says of the Quantum Scare. Strategy Still Is Still Down 6% as Bitcoin Stocks Stay Under Pressure
+  - 新聞觀察：3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure
+  - 新聞觀察：3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock
+  - 新聞觀察：TSMC says it has not increased investment in Arizona factory
 - **price_routes**：ok，16846 筆
