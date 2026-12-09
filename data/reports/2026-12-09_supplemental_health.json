@@ -13,9 +13,9 @@
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/news_market_events.parquet",
     "latest_titles": [
-      "Nvidia's legal headache may only be beginning: Expert",
-      "Nearly 9,000 email addresses from Jack Dorsey’s wallet app leaked",
-      "The SpaceX-Tesla Merger Is Off for Now, but Here's Why I Still Think It'll Happen"
+      "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
+      "Dollar Rises Ahead of Fed Decision",
+      "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome"
     ]
   },
   "chip.taiwan_institutional": {
@@ -61,7 +61,7 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": true,
-    "rows": 6052,
+    "rows": 6075,
     "attempts": [
       {
         "provider": "taifex",
@@ -71,7 +71,7 @@
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 6052
+        "rows": 6075
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_futures_open_interest.parquet"
@@ -80,19 +80,19 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 369338,
+    "rows": 375966,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 369338
+        "rows": 375966
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_options.parquet"
   },
   "price_routes": {
     "status": "ok",
-    "rows": 16833,
+    "rows": 16834,
     "routes": {
       "prices.us_stock": {
         "expected_symbols": [
@@ -277,7 +277,7 @@
               "TX"
             ],
             "row_counts": {
-              "TX": 1211
+              "TX": 1212
             }
           }
         ],
