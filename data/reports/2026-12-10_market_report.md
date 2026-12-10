@@ -7,20 +7,20 @@
 ## 0. 今日自動摘要
 
 - **市場狀態：** 轉弱
-- **平均風險：** 52.40
+- **平均風險：** 52.30
 - **異常標的：** BTC-USD、NVDA、TSLA
-- **相對強勢：** ^VIX、TWD=X、DX-Y.NYB
+- **相對強勢：** ^VIX、DX-Y.NYB、TWD=X
 - **相對弱勢：** NVDA、TAIEX、TSLA
 - **資料品質：** 警告（2 項）
 - **觀察重點：**
   - 優先追蹤 BTC-USD 的波動與異常風險是否持續升高。
   - 觀察 NVDA 能否停止轉弱，並修復短中期動能。
-  - CRYPTO 與 US_VOLATILITY 單日表現差距約 11.38%，留意跨市場背離。
+  - CRYPTO 與 US_VOLATILITY 單日表現差距約 11.64%，留意跨市場背離。
   - 資料健康檢查有警告，解讀訊號時需保留不確定性。
 
 ## 1. 市場總覽
 
-- 平均風險分數：52.40
+- 平均風險分數：52.30
 - 主要目的：找出相對強弱、波動擴大與異常訊號。
 
 ## 2. 標的分數表
@@ -30,26 +30,26 @@
 | 2317.TW | 215.50 | -0.69% | -10.95% | 0.00 | 26.01 | 58.78 | 51.32 | 轉弱/中 |
 | 2330.TW | 2,113.00 | -0.47% | -11.48% | 0.00 | 18.95 | 56.12 | 47.94 | 轉弱/中 |
 | 2382.TW | 268.50 | 0.75% | -9.90% | 0.00 | 33.74 | 64.04 | 51.82 | 轉弱/中 |
-| AMD | 437.85 | 4.51% | -15.02% | 0.00 | 30.39 | — | 62.09 | 偏弱/高 |
-| BTC-USD | 50,294.51 | 6.34% | -18.75% | 0.00 | 54.42 | — | 66.80 | 轉弱/高 |
-| DX-Y.NYB | 104.58 | -0.15% | 1.11% | 100.00 | 50.70 | — | 25.00 | 偏多/低 |
-| NVDA | 132.82 | 2.28% | -21.23% | 0.00 | 3.14 | — | 66.71 | 偏弱/高 |
+| AMD | 437.85 | 4.51% | -15.02% | 0.00 | 30.39 | — | 62.07 | 偏弱/高 |
+| BTC-USD | 50,420.13 | 6.60% | -18.55% | 0.00 | 55.75 | — | 66.82 | 轉弱/高 |
+| DX-Y.NYB | 104.65 | -0.09% | 1.17% | 100.00 | 51.04 | — | 24.90 | 偏多/低 |
+| NVDA | 132.82 | 2.28% | -21.23% | 0.00 | 3.14 | — | 66.69 | 偏弱/高 |
 | TAIEX | 38,633.29 | -0.88% | -12.71% | 0.00 | 18.86 | — | 62.83 | 偏弱/高 |
-| TSLA | 349.02 | -4.30% | -8.10% | 20.00 | 3.89 | — | 63.80 | 偏弱/高 |
-| TWD=X | 33.00 | 0.10% | 0.13% | 100.00 | 50.84 | — | 22.37 | 偏多/低 |
-| TX | 39,695.00 | 2.75% | -8.07% | 0.00 | 35.61 | — | 61.80 | 轉弱/高 |
-| ^TNX | 4.94 | -1.34% | -0.92% | 0.00 | 41.85 | — | 37.22 | 轉弱/中 |
-| ^VIX | 20.73 | -5.04% | 18.52% | 75.00 | 88.75 | — | 61.55 | 偏多/高 |
+| TSLA | 349.02 | -4.30% | -8.10% | 20.00 | 3.89 | — | 63.79 | 偏弱/高 |
+| TWD=X | 32.96 | -0.01% | 0.02% | 100.00 | 50.28 | — | 21.74 | 偏多/低 |
+| TX | 38,930.00 | 0.77% | -9.84% | 0.00 | 25.70 | — | 61.31 | 轉弱/高 |
+| ^TNX | 4.94 | -1.34% | -0.92% | 0.00 | 41.85 | — | 37.20 | 轉弱/中 |
+| ^VIX | 20.73 | -5.04% | 18.52% | 75.00 | 88.75 | — | 61.53 | 偏多/高 |
 
 ## 3. 今日異常訊號
 
-- **BTC-USD**：風險分數 66.80，波動風險 100.00，小波異常 52.40，量比 0.85。
-- **NVDA**：風險分數 66.71，波動風險 100.00，小波異常 52.06，量比 0.70。
-- **TSLA**：風險分數 63.80，波動風險 100.00，小波異常 19.38，量比 1.10。
+- **BTC-USD**：風險分數 66.82，波動風險 100.00，小波異常 52.67，量比 0.85。
+- **NVDA**：風險分數 66.69，波動風險 100.00，小波異常 52.06，量比 0.73。
+- **TSLA**：風險分數 63.79，波動風險 100.00，小波異常 19.38，量比 1.11。
 
 ## 4. 相對強弱排序
 
-**相對強勢：** ^VIX、TWD=X、DX-Y.NYB
+**相對強勢：** ^VIX、DX-Y.NYB、TWD=X
 
 **相對弱勢：** NVDA、TAIEX、TSLA
 
@@ -57,7 +57,7 @@
 
 - 優先追蹤 BTC-USD 的波動與異常風險是否持續升高。
 - 觀察 NVDA 能否停止轉弱，並修復短中期動能。
-- CRYPTO 與 US_VOLATILITY 單日表現差距約 11.38%，留意跨市場背離。
+- CRYPTO 與 US_VOLATILITY 單日表現差距約 11.64%，留意跨市場背離。
 - 資料健康檢查有警告，解讀訊號時需保留不確定性。
 
 ## 6. 未來高低區間模型
@@ -84,12 +84,12 @@
 
 ## 7. 外部資料來源狀態
 
-- **chip.taiwan_institutional**：ok，7270 筆，來源 finmind
+- **chip.taiwan_institutional**：ok，7285 筆，來源 finmind
 - **chip.taiwan_margin_short**：ok，2910 筆，來源 finmind
-- **derivatives.taiwan_futures_open_interest**：ok，6066 筆，來源 finmind（備援）
-- **derivatives.taiwan_options**：ok，373362 筆，來源 finmind
+- **derivatives.taiwan_futures_open_interest**：ok，6079 筆，來源 finmind（備援）
+- **derivatives.taiwan_options**：ok，376442 筆，來源 finmind
 - **news.market_events**：ok，97 筆，來源 yahoo_finance_news
-  - 新聞觀察：Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses
-  - 新聞觀察：Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving
-  - 新聞觀察：Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations
+  - 新聞觀察：Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
+  - 新聞觀察：The AI Boom Depends On Nvidia For More Than Just Chips. Apollo's CEO Warns Of Risks If The Company Steps Back.
+  - 新聞觀察：Nvidia just put a giant warning label on its own stock
 - **price_routes**：ok，16835 筆
