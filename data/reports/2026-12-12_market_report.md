@@ -31,21 +31,21 @@
 | 2330.TW | 2,010.00 | -4.74% | -14.18% | 0.00 | 1.58 | 57.62 | 50.29 | 轉弱/中 |
 | 2382.TW | 261.50 | -2.43% | -5.42% | 0.00 | 32.12 | 100.00 | 62.00 | 中性/高 |
 | AMD | 420.28 | 3.15% | -28.19% | 0.00 | 2.31 | — | 64.20 | 偏弱/高 |
-| BTC-USD | 46,880.00 | 0.01% | -21.99% | 0.00 | 18.90 | — | 65.05 | 轉弱/高 |
-| DX-Y.NYB | 105.49 | -0.17% | 1.94% | 100.00 | 53.21 | — | 24.56 | 強勢/低 |
-| NVDA | 127.53 | 1.56% | -23.14% | 0.00 | 4.68 | — | 67.02 | 偏弱/高 |
+| BTC-USD | 46,930.45 | 0.11% | -21.91% | 0.00 | 19.44 | — | 65.03 | 轉弱/高 |
+| DX-Y.NYB | 105.51 | -0.15% | 1.95% | 100.00 | 53.29 | — | 24.60 | 強勢/低 |
+| NVDA | 127.53 | 1.56% | -23.14% | 0.00 | 4.68 | — | 67.03 | 偏弱/高 |
 | TAIEX | 36,814.39 | -5.31% | -15.71% | 0.00 | 0.00 | — | 66.92 | 偏弱/高 |
-| TSLA | 349.17 | 0.37% | -12.15% | 20.00 | 10.99 | — | 62.58 | 轉弱/高 |
-| TWD=X | 33.04 | 0.11% | 0.30% | 100.00 | 51.21 | — | 22.64 | 強勢/低 |
+| TSLA | 349.17 | 0.37% | -12.15% | 20.00 | 10.99 | — | 62.59 | 轉弱/高 |
+| TWD=X | 33.04 | 0.11% | 0.30% | 100.00 | 51.21 | — | 22.65 | 強勢/低 |
 | TX | 36,554.00 | -6.10% | -16.61% | 0.00 | 0.00 | 45.50 | 64.00 | 轉弱/高 |
 | ^TNX | 4.88 | -0.93% | -4.31% | 0.00 | 37.40 | — | 34.87 | 轉弱/低 |
-| ^VIX | 23.25 | -11.36% | 20.47% | 75.00 | 74.74 | — | 61.86 | 偏多/高 |
+| ^VIX | 23.25 | -11.36% | 20.47% | 75.00 | 74.74 | — | 61.87 | 偏多/高 |
 
 ## 3. 今日異常訊號
 
-- **NVDA**：風險分數 67.02，波動風險 100.00，小波異常 50.92，量比 0.79。
-- **TAIEX**：風險分數 66.92，波動風險 100.00，小波異常 30.80，量比 0.00。
-- **BTC-USD**：風險分數 65.05，波動風險 100.00，小波異常 32.36，量比 0.50。
+- **NVDA**：風險分數 67.03，波動風險 100.00，小波異常 50.92，量比 0.80。
+- **TAIEX**：風險分數 66.92，波動風險 100.00，小波異常 30.80，量比 0.76。
+- **BTC-USD**：風險分數 65.03，波動風險 100.00，小波異常 32.14，量比 0.60。
 
 ## 4. 相對強弱排序
 
@@ -89,7 +89,7 @@
 - **derivatives.taiwan_futures_open_interest**：ok，6051 筆，來源 finmind（備援）
 - **derivatives.taiwan_options**：ok，376898 筆，來源 finmind
 - **news.market_events**：ok，96 筆，來源 yahoo_finance_news
-  - 新聞觀察：Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
-  - 新聞觀察：Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls
-  - 新聞觀察：Elon Musk says U.S. debt crisis is "already here." Bitcoin miners feel the heat
+  - 新聞觀察：McDonald’s Became a Dividend King This Year. This Consumer Stock Could Join It in 2027.
+  - 新聞觀察：Nvidia Stock Faces a New Headache From Washington Over Jensen Huang
+  - 新聞觀察：Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?
 - **price_routes**：ok，16845 筆
