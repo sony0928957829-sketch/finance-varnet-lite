@@ -7,9 +7,9 @@
 ## 0. 今日自動摘要
 
 - **市場狀態：** 轉弱
-- **平均風險：** 50.71
+- **平均風險：** 50.73
 - **異常標的：** NVDA、BTC-USD、TSLA
-- **相對強勢：** DX-Y.NYB、TWD=X、TX
+- **相對強勢：** DX-Y.NYB、TWD=X、AMD
 - **相對弱勢：** BTC-USD、TAIEX、^VIX
 - **資料品質：** 警告（2 項）
 - **觀察重點：**
@@ -20,7 +20,7 @@
 
 ## 1. 市場總覽
 
-- 平均風險分數：50.71
+- 平均風險分數：50.73
 - 主要目的：找出相對強弱、波動擴大與異常訊號。
 
 ## 2. 標的分數表
@@ -30,26 +30,26 @@
 | 2317.TW | 216.00 | 1.89% | -2.04% | 0.00 | 52.92 | 41.87 | 46.35 | 轉弱/中 |
 | 2330.TW | 2,090.00 | 3.47% | -0.15% | 0.00 | 55.74 | 51.34 | 43.07 | 轉弱/中 |
 | 2382.TW | 270.50 | 2.46% | 3.05% | 40.00 | 60.98 | 67.32 | 51.15 | 中性/中 |
-| AMD | 507.18 | 11.60% | -4.33% | 25.00 | 100.00 | — | 61.85 | 中性/高 |
-| BTC-USD | 45,052.45 | 2.42% | -24.74% | 0.00 | 8.59 | — | 65.58 | 偏弱/高 |
-| DX-Y.NYB | 105.94 | -0.64% | 1.55% | 100.00 | 51.68 | — | 22.41 | 中性/低 |
-| NVDA | 137.77 | 11.75% | -8.59% | 0.00 | 78.27 | — | 65.62 | 轉弱/高 |
+| AMD | 507.18 | 11.60% | -4.33% | 25.00 | 100.00 | — | 61.89 | 中性/高 |
+| BTC-USD | 44,772.54 | 1.78% | -25.21% | 0.00 | 5.41 | — | 65.48 | 偏弱/高 |
+| DX-Y.NYB | 106.05 | -0.53% | 1.66% | 100.00 | 52.19 | — | 24.03 | 中性/低 |
+| NVDA | 137.77 | 11.75% | -8.59% | 0.00 | 78.27 | — | 65.66 | 轉弱/高 |
 | TAIEX | 38,267.23 | 3.80% | -0.42% | 0.00 | 55.23 | — | 61.04 | 偏弱/高 |
-| TSLA | 376.03 | 3.43% | -2.00% | 20.00 | 66.67 | — | 64.26 | 轉弱/高 |
-| TWD=X | 33.07 | -0.11% | 0.42% | 100.00 | 50.71 | — | 20.82 | 中性/低 |
-| TX | 40,075.00 | 4.01% | 11.71% | 40.00 | 89.11 | — | 61.55 | 中性/高 |
-| ^TNX | 4.97 | 1.55% | -1.88% | 25.00 | 51.64 | — | 33.77 | 轉弱/低 |
-| ^VIX | 20.38 | -14.26% | -28.34% | 60.00 | 0.00 | — | 61.74 | 偏弱/高 |
+| TSLA | 376.03 | 3.43% | -2.00% | 20.00 | 66.67 | — | 64.30 | 轉弱/高 |
+| TWD=X | 33.07 | -0.11% | 0.42% | 100.00 | 50.71 | — | 20.87 | 中性/低 |
+| TX | 38,757.00 | 0.59% | 8.03% | 15.00 | 72.01 | — | 60.09 | 中性/高 |
+| ^TNX | 4.97 | 1.55% | -1.88% | 25.00 | 51.64 | — | 33.82 | 轉弱/低 |
+| ^VIX | 20.38 | -14.26% | -28.34% | 60.00 | 0.00 | — | 61.78 | 偏弱/高 |
 
 ## 3. 今日異常訊號
 
-- **NVDA**：風險分數 65.62，波動風險 100.00，小波異常 40.96，量比 1.17。
-- **BTC-USD**：風險分數 65.58，波動風險 100.00，小波異常 41.80，量比 0.59。
-- **TSLA**：風險分數 64.26，波動風險 100.00，小波異常 22.01，量比 0.74。
+- **NVDA**：風險分數 65.66，波動風險 100.00，小波異常 40.96，量比 1.17。
+- **BTC-USD**：風險分數 65.48，波動風險 100.00，小波異常 40.52，量比 0.72。
+- **TSLA**：風險分數 64.30，波動風險 100.00，小波異常 22.01，量比 0.74。
 
 ## 4. 相對強弱排序
 
-**相對強勢：** DX-Y.NYB、TWD=X、TX
+**相對強勢：** DX-Y.NYB、TWD=X、AMD
 
 **相對弱勢：** BTC-USD、TAIEX、^VIX
 
@@ -84,12 +84,12 @@
 
 ## 7. 外部資料來源狀態
 
-- **chip.taiwan_institutional**：ok，7270 筆，來源 finmind
-- **chip.taiwan_margin_short**：ok，2910 筆，來源 finmind
-- **derivatives.taiwan_futures_open_interest**：ok，6061 筆，來源 finmind（備援）
-- **derivatives.taiwan_options**：ok，376162 筆，來源 finmind
+- **chip.taiwan_institutional**：ok，7285 筆，來源 finmind
+- **chip.taiwan_margin_short**：ok，2916 筆，來源 finmind
+- **derivatives.taiwan_futures_open_interest**：ok，6072 筆，來源 finmind（備援）
+- **derivatives.taiwan_options**：ok，379470 筆，來源 finmind
 - **news.market_events**：ok，96 筆，來源 yahoo_finance_news
-  - 新聞觀察：Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why
-  - 新聞觀察：Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite
-  - 新聞觀察：Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt
+  - 新聞觀察：Wall Street's Tech rebound faces a reality check
+  - 新聞觀察：JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’
+  - 新聞觀察：Update: US Equity Futures Lower Pre-Bell as Tech Stock Rally Halts
 - **price_routes**：ok，16835 筆
