@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:32:53.719805+00:00",
+  "generated_at": "2026-12-23T15:04:08.071534+00:00",
   "as_of": "2026-12-23",
   "primary_source": "yfinance",
   "status": "warning",
@@ -220,7 +220,7 @@
     },
     "DX-Y.NYB": {
       "market": "US_DOLLAR",
-      "row_count": 1360,
+      "row_count": 1361,
       "first_datetime": "2021-12-23T00:00:00",
       "latest_datetime": "2026-12-22T00:00:00",
       "age_days": 1,
