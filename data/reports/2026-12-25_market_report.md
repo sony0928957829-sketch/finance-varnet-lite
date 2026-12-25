@@ -15,7 +15,7 @@
 - **觀察重點：**
   - 優先追蹤 ^VIX 的波動與異常風險是否持續升高。
   - 觀察 ^VIX 能否停止轉弱，並修復短中期動能。
-  - CRYPTO 與 US_VOLATILITY 單日表現差距約 10.13%，留意跨市場背離。
+  - CRYPTO 與 US_VOLATILITY 單日表現差距約 10.14%，留意跨市場背離。
   - 資料健康檢查有警告，解讀訊號時需保留不確定性。
 
 ## 1. 市場總覽
@@ -31,8 +31,8 @@
 | 2330.TW | 2,120.00 | 2.66% | -0.84% | 0.00 | 56.37 | 60.01 | 40.59 | 轉弱/中 |
 | 2382.TW | 296.00 | 2.25% | 5.34% | 65.00 | 76.69 | 90.89 | 46.94 | 中性/中 |
 | AMD | 481.10 | -1.34% | 18.49% | 40.00 | 69.11 | — | 63.86 | 轉弱/高 |
-| BTC-USD | 49,181.67 | 4.64% | 8.43% | 40.00 | 78.50 | — | 61.50 | 轉弱/高 |
-| DX-Y.NYB | 106.06 | -0.29% | 1.28% | 100.00 | 51.04 | — | 26.08 | 中性/低 |
+| BTC-USD | 49,187.50 | 4.66% | 8.44% | 40.00 | 78.56 | — | 61.50 | 轉弱/高 |
+| DX-Y.NYB | 106.06 | -0.29% | 1.28% | 100.00 | 51.02 | — | 26.10 | 中性/低 |
 | NVDA | 141.83 | 0.72% | -4.85% | 25.00 | 48.88 | — | 61.53 | 偏弱/高 |
 | TAIEX | 38,040.02 | 2.06% | -2.84% | 0.00 | 49.12 | — | 50.31 | 偏弱/中 |
 | TSLA | 393.52 | -0.13% | 3.52% | 100.00 | 62.10 | — | 59.36 | 中性/中 |
@@ -57,7 +57,7 @@
 
 - 優先追蹤 ^VIX 的波動與異常風險是否持續升高。
 - 觀察 ^VIX 能否停止轉弱，並修復短中期動能。
-- CRYPTO 與 US_VOLATILITY 單日表現差距約 10.13%，留意跨市場背離。
+- CRYPTO 與 US_VOLATILITY 單日表現差距約 10.14%，留意跨市場背離。
 - 資料健康檢查有警告，解讀訊號時需保留不確定性。
 
 ## 6. 未來高低區間模型
@@ -88,8 +88,8 @@
 - **chip.taiwan_margin_short**：ok，2910 筆，來源 finmind
 - **derivatives.taiwan_futures_open_interest**：ok，6037 筆，來源 finmind（備援）
 - **derivatives.taiwan_options**：ok，379408 筆，來源 finmind
-- **news.market_events**：ok，93 筆，來源 yahoo_finance_news
-  - 新聞觀察：Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.
-  - 新聞觀察：Uber founder sends Elon Musk a rare message
-  - 新聞觀察：5 Stocks That Will Make You Rich Over the Next 5 Years
+- **news.market_events**：ok，82 筆，來源 yahoo_finance_news
+  - 新聞觀察：Is Berkshire Hathaway Stock a Buy Heading Into 2027?
+  - 新聞觀察：Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen
+  - 新聞觀察：Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into
 - **price_routes**：ok，16840 筆
