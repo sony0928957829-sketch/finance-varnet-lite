@@ -3,31 +3,31 @@
     "status": "ok",
     "provider": "yahoo_finance_news",
     "fallback_used": false,
-    "rows": 93,
+    "rows": 94,
     "attempts": [
       {
         "provider": "yahoo_finance_news",
         "status": "ok",
-        "rows": 93
+        "rows": 94
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/news_market_events.parquet",
     "latest_titles": [
-      "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
-      "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
-      "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?"
+      "Nu Holdings Can Now Buy Back Up to $2 Billion of Its Own Stock. Should You Buy It Too?",
+      "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying",
+      "When Could Bitcoin Realistically Trade Above $70,000 Again?"
     ]
   },
   "chip.taiwan_institutional": {
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 7240,
+    "rows": 7255,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 7240
+        "rows": 7255
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/chip_taiwan_institutional.parquet",
@@ -43,12 +43,12 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 2898,
+    "rows": 2904,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 2898
+        "rows": 2904
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/chip_taiwan_margin_short.parquet",
@@ -61,7 +61,7 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": true,
-    "rows": 6040,
+    "rows": 6051,
     "attempts": [
       {
         "provider": "taifex",
@@ -71,7 +71,7 @@
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 6040
+        "rows": 6051
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_futures_open_interest.parquet"
@@ -80,12 +80,12 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 382148,
+    "rows": 385026,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 382148
+        "rows": 385026
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_options.parquet"
