@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:02:26.243132+00:00",
+  "generated_at": "2026-12-29T04:49:58.590130+00:00",
   "as_of": "2026-12-29",
   "primary_source": "yfinance",
   "status": "warning",
@@ -260,10 +260,10 @@
     },
     "TX": {
       "market": "TW_DERIVATIVES",
-      "row_count": 1210,
+      "row_count": 1211,
       "first_datetime": "2021-12-29T00:00:00",
-      "latest_datetime": "2026-12-28T00:00:00",
-      "age_days": 1,
+      "latest_datetime": "2026-12-29T00:00:00",
+      "age_days": 0,
       "sources": [
         "finmind"
       ],

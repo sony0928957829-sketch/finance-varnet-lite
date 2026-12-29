@@ -3,19 +3,19 @@
     "status": "ok",
     "provider": "yahoo_finance_news",
     "fallback_used": false,
-    "rows": 92,
+    "rows": 93,
     "attempts": [
       {
         "provider": "yahoo_finance_news",
         "status": "ok",
-        "rows": 92
+        "rows": 93
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/news_market_events.parquet",
     "latest_titles": [
-      "Why 10-year yields and gold are ignoring the Cuba strikes",
-      "Apollo's 5-Fold AI Growth Forecast Comes With a Catch",
-      "Apollo's 5-Fold AI Growth Forecast Comes With a Catch"
+      "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
+      "What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?",
+      "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?"
     ]
   },
   "chip.taiwan_institutional": {
@@ -61,7 +61,7 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": true,
-    "rows": 6032,
+    "rows": 6040,
     "attempts": [
       {
         "provider": "taifex",
@@ -71,7 +71,7 @@
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 6032
+        "rows": 6040
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_futures_open_interest.parquet"
@@ -80,19 +80,19 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 379276,
+    "rows": 382148,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 379276
+        "rows": 382148
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_options.parquet"
   },
   "price_routes": {
     "status": "ok",
-    "rows": 16829,
+    "rows": 16830,
     "routes": {
       "prices.us_stock": {
         "expected_symbols": [
@@ -277,7 +277,7 @@
               "TX"
             ],
             "row_counts": {
-              "TX": 1210
+              "TX": 1211
             }
           }
         ],
