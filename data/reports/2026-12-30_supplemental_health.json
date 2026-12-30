@@ -13,21 +13,21 @@
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/news_market_events.parquet",
     "latest_titles": [
-      "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-      "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-      "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi"
+      "Dollar gains before Fed meeting minutes",
+      "Will Power Plant Acquisition Change MARA Holdings (MARA) AI Infrastructure Narrative",
+      "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow"
     ]
   },
   "chip.taiwan_institutional": {
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 7255,
+    "rows": 7270,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 7255
+        "rows": 7270
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/chip_taiwan_institutional.parquet",
@@ -43,12 +43,12 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": false,
-    "rows": 2904,
+    "rows": 2910,
     "attempts": [
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 2904
+        "rows": 2910
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/chip_taiwan_margin_short.parquet",
@@ -61,7 +61,7 @@
     "status": "ok",
     "provider": "finmind",
     "fallback_used": true,
-    "rows": 6038,
+    "rows": 6049,
     "attempts": [
       {
         "provider": "taifex",
@@ -71,21 +71,27 @@
       {
         "provider": "finmind",
         "status": "ok",
-        "rows": 6038
+        "rows": 6049
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_futures_open_interest.parquet"
   },
   "derivatives.taiwan_options": {
     "status": "ok",
-    "provider": "finmind",
-    "fallback_used": false,
-    "rows": 381736,
+    "provider": "taifex",
+    "fallback_used": true,
+    "rows": 44,
     "attempts": [
       {
         "provider": "finmind",
+        "status": "error",
+        "rows": 0,
+        "error": "The read operation timed out"
+      },
+      {
+        "provider": "taifex",
         "status": "ok",
-        "rows": 381736
+        "rows": 44
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/derivatives_taiwan_options.parquet"
