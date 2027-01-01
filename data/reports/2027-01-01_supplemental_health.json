@@ -3,19 +3,19 @@
     "status": "ok",
     "provider": "yahoo_finance_news",
     "fallback_used": false,
-    "rows": 93,
+    "rows": 94,
     "attempts": [
       {
         "provider": "yahoo_finance_news",
         "status": "ok",
-        "rows": 93
+        "rows": 94
       }
     ],
     "path": "/home/runner/work/finance-varnet-lite/finance-varnet-lite/data/alternative/news_market_events.parquet",
     "latest_titles": [
-      "Is Bitcoin Too Cheap to Ignore at $49,300?",
-      "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
-      "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall"
+      "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+      "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
+      "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026"
     ]
   },
   "chip.taiwan_institutional": {
